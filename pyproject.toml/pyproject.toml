@@ -1,7 +1,7 @@
 [tool.poetry]
  name = "fastapi-portfolio-api"
-> version = "0.1.0"
-> description = "Portfolio FastAPI backend"
+version = "0.1.0"
+description = "Portfolio FastAPI backend"
 > authors = ["Oladapo Jr <oladaposegun62@gmail.com>"]
 
 
